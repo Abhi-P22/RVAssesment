@@ -77,7 +77,7 @@ gtag('config', 'UA-129877673-1');
 
 <div class="login_page_new_ui">
   <div class="left">
-    <svg role="img" aria-label="Label Studio Logo" class="ls-logo" width="194" height="30" viewBox="0 0 194 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- <svg role="img" aria-label="Label Studio Logo" class="ls-logo" width="194" height="30" viewBox="0 0 194 30" fill="none" xmlns="http://www.w3.org/2000/svg">
       <title>Label Studio Logo</title>
       <g clip-path="url(#clip0_676_1267)">
         <rect x="3.57416" y="4.84192" width="22.637" height="21.4456" fill="#FFD6CD"/>
@@ -99,9 +99,13 @@ gtag('config', 'UA-129877673-1');
         <rect width="30.0245" height="29.9383" fill="white"/>
         </clipPath>
       </defs>
-    </svg>
-      
-    <h3>A full-fledged open source solution for data labeling</h3>
+    </svg> -->
+    <img
+    class="ls-logo"
+    alt="Label Studio Logo"
+    src="{{ settings.HOSTNAME }}{% static 'images/label_studio_logo.svg' %}"
+  />
+    <h3>A open source solution for data labeling</h3>
 
     {% include 'users/new-ui/user_tips.html' %}
 
